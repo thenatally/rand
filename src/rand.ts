@@ -100,7 +100,7 @@ if (!cmd) usage();
 
 function getLen(len: number, bitsPerChar: number): number {
     if (bytesFlag) {
-        len = len * 8;
+        len = Math.ceil(len * 8 / bitsPerChar);
     }
     if (bitsFlag) {
         len = Math.ceil(len / bitsPerChar);
