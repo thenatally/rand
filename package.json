@@ -1,0 +1,41 @@
+{
+  "name": "@thetally/rand",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A command-line random data generator utility",
+  "main": "dist/rand.js",
+  "bin": {
+    "rand": "./dist/rand.js"
+  },
+  "files": [
+    "dist/rand.js",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node dist/test.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "preferGlobal": true,
+  "keywords": [
+    "random",
+    "generator",
+    "uuid",
+    "hex",
+    "base64",
+    "password",
+    "cli",
+    "command-line"
+  ],
+  "author": "tally",
+  "license": "ISC",
+  "engines": {
+    "node": ">=10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  }
+}
